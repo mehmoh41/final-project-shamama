@@ -1,0 +1,192 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat";
+}
+.header-container {
+  background-color: white;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+   position: sticky;
+  top: 0;
+  z-index: 5;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 900px;
+  margin: 0 auto;
+  padding: 20px 0;
+ 
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.edu {
+  color: rgb(77, 158, 77);
+}
+.links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.links a {
+  text-decoration: none;
+  color: rgb(52, 52, 52);
+}
+.links a:first-child {
+  color: rgb(77, 158, 77);
+}
+.search {
+  margin-left: 20px;
+  display: flex;
+  align-items: center;
+}
+.search input {
+  padding: 10px;
+  border: 1px solid rgb(195, 195, 195);
+}
+.search svg {
+  padding: 6px;
+  border: 1px solid rgb(195, 195, 195);
+  background: transparent;
+}
+.hero-image {
+  background-image: url("images/hero-image.jpg");
+  width: 100%;
+  height: 500px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.overlay {
+  width: 100%;
+  height: auto;
+  position: absolute;
+  inset: 0;
+  /* left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0; */
+  background-color: rgba(0, 0, 0, 0.8);
+}
+.hero-image .text {
+  width: 500px;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  color: white;
+}
+
+.hero-image .text #span01 {
+  background-color: rgb(77, 158, 77);
+  color: white;
+  z-index: 2;
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+.hero-image .text h1 {
+  font-size: 40px;
+  text-align: center;
+  z-index: 2;
+  margin: 8px 0;
+  text-transform: capitalize;
+}
+.hero-image .text p {
+  z-index: 2;
+  text-align: center;
+  font-size: 13px;
+  color: rgb(225, 224, 224);
+  margin-bottom: 28px;
+}
+.hero-image .text .buttons {
+  display: flex;
+  z-index: 2;
+  gap: 14px;
+}
+.hero-image .text #btn01 {
+  padding: 12px 18px;
+  border: none;
+    font-size: 12px;
+
+}
+.hero-image .text #btn02 {
+  background-color: rgb(77, 158, 77);
+  padding: 12px 18px;
+  border: none;
+  color: white;
+    font-size: 12px;
+
+}
+.info-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 10px 16px;
+  /* background-color: blue; */
+}
+.info-section > div {
+  border-right: 1px solid rgb(188, 188, 188);
+}
+.about-wrapper {
+    background-color: rgb(244, 244, 244);
+    padding: 40px 0;
+}
+.about {
+  width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+.about .image img {
+  width: 400px;
+  height: 500px;
+}
+.about .text span {
+  background-color: rgb(77, 158, 77);
+  padding: 10px 16px;
+  border-bottom-right-radius: 22px;
+  border-top-right-radius: 22px;
+  border-top-left-radius: 30px;
+  color: white;
+}
+.about .text h1 {
+  font-size: 24px;
+  font-weight: 800;
+}
+.about .text button {
+  background-color: black;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  margin-right: 8px;
+}
+.about .text .play {
+  display: flex;
+  align-items: center;
+}
+.about .image-container {
+  display: flex;
+  gap: 8px;
+}
+.about .image-container .left {
+  flex: 2;
+}
+.about .image-container .right {
+  flex: 1;
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+}
